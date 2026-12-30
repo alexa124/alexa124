@@ -28,7 +28,7 @@
 
 ---
 
-## 👨‍💻 About Me
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&section=header&text=About%20Me&fontSize=28&fontColor=58A6FF" width="100%"/></p>
 
 - 🎓 **B.Tech in Computer Science & Engineering** at **LNCT Indore** — Class of 2028
 - 🎯 Preparing for **GATE CS**, building strong CS fundamentals subject by subject
@@ -40,7 +40,7 @@
 
 ---
 
-## 🚀 Featured Projects
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&section=header&text=Featured%20Projects&fontSize=28&fontColor=58A6FF" width="100%"/></p>
 
 ### ❤️ HopeHub — Donation & Child Welfare Platform
 
@@ -68,7 +68,7 @@ Predicts a building's heating & cooling load from its design using Linear Regres
 
 ---
 
-## 💼 Experience
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&section=header&text=Experience&fontSize=28&fontColor=58A6FF" width="100%"/></p>
 
 | Role | Organisation | When |
 | :--- | :--- | :--- |
@@ -78,7 +78,7 @@ Predicts a building's heating & cooling load from its design using Linear Regres
 
 ---
 
-## 🛠️ Tech Stack
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&section=header&text=Tech%20Stack&fontSize=28&fontColor=58A6FF" width="100%"/></p>
 
 **Languages**
 
@@ -109,7 +109,7 @@ Predicts a building's heating & cooling load from its design using Linear Regres
 
 ---
 
-## 📊 GitHub Stats
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&section=header&text=GitHub%20Stats&fontSize=28&fontColor=58A6FF" width="100%"/></p>
 
 
 
