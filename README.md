@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="profile-dark.svg" alt="Aman Pandey" width="100%" />
+</p>
+
 <!-- ══════════════════════════════════════════════════════════════ -->
 <!--   Aman Pandey · github.com/alexa124                          -->
 <!--   B.Tech CSE '28, LNCT Indore · GATE CS Aspirant             -->
