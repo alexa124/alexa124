@@ -42,12 +42,7 @@
 
 ## 🚀 Featured Projects
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-
-### ❤️ HopeHub
-**Donation & Child Welfare Platform**
+### ❤️ HopeHub — Donation & Child Welfare Platform
 
 Connects donors, NGOs and volunteers to support child welfare initiatives, with a quick-donate flow that makes giving take seconds.
 
@@ -55,11 +50,7 @@ Connects donors, NGOs and volunteers to support child welfare initiatives, with 
 
 [▶ Live Demo](https://donation-and-child-welfare-platform.vercel.app/) · [Code](https://github.com/alexa124/Donation-and-child-welfare-Platform-)
 
-    </td>
-    <td width="33%" valign="top">
-
-### ✈️ Travel Explorer
-**Plan trips without ten tabs**
+### ✈️ Travel Explorer — Plan trips without ten tabs
 
 Destination discovery with live weather, interactive maps and smart recommendations.
 
@@ -67,23 +58,13 @@ Destination discovery with live weather, interactive maps and smart recommendati
 
 [▶ Live Demo](https://travel-explorer-pink-gamma.vercel.app/) · [Code](https://github.com/alexa124/Travel-Explorer)
 
-    </td>
-    <td width="33%" valign="top">
+### 🌿 Green Building — Energy Efficiency Predictor
 
-### 🌿 Green Building
-**Energy Efficiency Predictor**
-
-Predicts a building's heating & cooling load from its design using Linear Regression on the ENB2012 dataset (768 buildings).
-
-**R² 0.91 heating · 0.89 cooling**
+Predicts a building's heating & cooling load from its design using Linear Regression on the ENB2012 dataset (768 buildings). **R² 0.91 heating · 0.89 cooling**
 
 `Python` `Flask` `scikit-learn` `Vercel`
 
 [▶ Live Demo](https://energy-efficiency-green-building.vercel.app/) · [Code](https://github.com/alexa124/EnergyEfficiency-GreenBuilding)
-
-    </td>
-  </tr>
-</table>
 
 ---
 
@@ -130,10 +111,7 @@ Predicts a building's heating & cooling load from its design using Linear Regres
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alexa124&show_icons=true&theme=tokyonight&hide_border=true" alt="Aman's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexa124&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
-</p>
+
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=alexa124&theme=tokyonight&hide_border=true" alt="GitHub streak" />
