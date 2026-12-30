@@ -1,84 +1,151 @@
-<h1 align="center">Hi , I'm Aman Pandey</h1>
-<h3 align="center">A passionate frontend developer</h3>
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!--   Aman Pandey · github.com/alexa124                          -->
+<!--   B.Tech CSE '28, LNCT Indore · GATE CS Aspirant             -->
+<!-- ══════════════════════════════════════════════════════════════ -->
 
-<p align="left">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=alexa124" alt="alexa124" />
-  </a>
-</p>
-
-- 🔭 I’m currently working on **Building a website**  
-- 🌱 I’m currently learning **Different courses**  
-- 📫 How to reach me **amanpandey2006@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://instagram.com/@amanpandey.0819" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="@amanpandey.0819" height="30" width="40" />
-  </a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/>
-  </a>
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/>
-  </a>
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  </a>
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/>
-  </a>
-  <a href="https://cloud.google.com" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  </a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-  </a>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=230&section=header&text=Aman%20Pandey&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20%7C%20LNCT%20Indore%20%2728%20%C2%B7%20GATE%20CS%20Aspirant&descAlignY=60&descSize=17" alt="Aman Pandey" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=alexa124&show_icons=true&locale=en&layout=compact" alt="alexa124" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Building+web+apps+that+ship+live+%F0%9F%9A%80;GATE+CS+aspirant+%F0%9F%8E%AF;HackerRank+5-Star+problem+solver+%E2%AD%90;React+%C2%B7+Node.js+%C2%B7+Flask+%C2%B7+MongoDB" alt="Typing intro" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=alexa124&" alt="alexa124" />
-</p>
-
-<h3 align="center">🎖 Holopin Badges:</h3>
-<p align="center">
-  <a href="https://holopin.io/@alexa124" target="_blank">
-    <img src="https://holopin.me/alexa124" alt="@alexa124's Holopin board" />
+  <a href="https://www.linkedin.com/in/aman-pandey-network" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://hackerrank.com/profile/amanpandey2006" target="_blank">
+    <img src="https://img.shields.io/badge/HackerRank-5%20Star-00B14F?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank 5 Star" />
+  </a>
+  <a href="https://instagram.com/amanpandey.0819" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-%40amanpandey.0819-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="mailto:amanpandey2006@gmail.com">
+    <img src="https://img.shields.io/badge/Email-amanpandey2006%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
-[![An image of @alexa124's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/alexa124)](https://holopin.io/@alexa124)
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 **B.Tech in Computer Science & Engineering** at **LNCT Indore** — Class of 2028
+- 🎯 Preparing for **GATE CS**, building strong CS fundamentals subject by subject
+- 🔭 Currently building **web projects** — deployed live, not just demos
+- 🌱 Currently learning **Data Structures & Algorithms, DBMS, Operating Systems, Computer Networks**
+- 💬 Ask me about **C++, Python, Java, JavaScript, React, Flask**
+- ⭐ **HackerRank 5-Star** — [see my profile](https://hackerrank.com/profile/amanpandey2006)
+- 📫 How to reach me: **amanpandey2006@gmail.com**
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+
+### ❤️ HopeHub
+**Donation & Child Welfare Platform**
+
+Connects donors, NGOs and volunteers to support child welfare initiatives, with a quick-donate flow that makes giving take seconds.
+
+`Web App` `Social Good` `Vercel`
+
+[▶ Live Demo](https://donation-and-child-welfare-platform.vercel.app/) · [Code](https://github.com/alexa124/Donation-and-child-welfare-Platform-)
+
+    </td>
+    <td width="33%" valign="top">
+
+### ✈️ Travel Explorer
+**Plan trips without ten tabs**
+
+Destination discovery with live weather, interactive maps and smart recommendations.
+
+`JavaScript` `Weather API` `Maps` `Vercel`
+
+[▶ Live Demo](https://travel-explorer-pink-gamma.vercel.app/) · [Code](https://github.com/alexa124/Travel-Explorer)
+
+    </td>
+    <td width="33%" valign="top">
+
+### 🌿 Green Building
+**Energy Efficiency Predictor**
+
+Predicts a building's heating & cooling load from its design using Linear Regression on the ENB2012 dataset (768 buildings).
+
+**R² 0.91 heating · 0.89 cooling**
+
+`Python` `Flask` `scikit-learn` `Vercel`
+
+[▶ Live Demo](https://energy-efficiency-green-building.vercel.app/) · [Code](https://github.com/alexa124/EnergyEfficiency-GreenBuilding)
+
+    </td>
+  </tr>
+</table>
+
+---
+
+## 💼 Experience
+
+| Role | Organisation | When |
+| :--- | :--- | :--- |
+| **Front End Web Development Intern** | Edunet Foundation with AICTE & IBM SkillsBuild | Aug – Sep 2025 |
+| **AI & Data Analytics (Green Skills) Intern** | AICTE, Shell India & Edunet Foundation / Skills4Future | Aug – Sep 2025 |
+| **GirlScript Summer of Code 2025 — Contributor** | GirlScript Foundation | Jul – Oct 2025 |
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Backend & Database**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=alexa124&show_icons=true&theme=tokyonight&hide_border=true" alt="Aman's GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexa124&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=alexa124&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+---
+
+<p align="center">
+  <i>Thanks for stopping by! I'm always up for talking about web development, GATE preparation, or a project idea.<br/>
+  Reach me on <a href="https://www.linkedin.com/in/aman-pandey-network">LinkedIn</a> or at <a href="mailto:amanpandey2006@gmail.com">amanpandey2006@gmail.com</a>.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=110&section=footer" alt="" width="100%" />
+</p>
